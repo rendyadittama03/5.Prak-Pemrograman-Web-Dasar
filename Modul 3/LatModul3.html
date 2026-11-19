@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar membuat form</title>
+</head>
+<body>
+    <form action="formulir.html" method="get"/>
+    Nama :
+    <input type="text" name="nama" value="Nama Kamu" />
+    <br /><br />
+
+    Password :
+    <input type="password" name="password" />
+    <br /><br />
+
+    jenis kelamin :
+    <input type="radio" name="jenis_kelamin" value="laki_laki" checked/>
+
+    Laki - laki
+    <input type="radio" name="jenis_kelamin" value="perempuan" />
+
+    perempuan
+    <br /><br />
+
+    Hobi :
+    <input type="checkbox" name="hobi_baca" /> Membaca Buku
+    <input type="checkbox" name="hobi_nulis" checked /> Menulis
+    <input type="checkbox" name="hobi_mancing" /> Memancing
+    <br /><br />
+
+    Asal kota
+    <select name="asal_kota" >
+        <option value="Kota Madiun"> Madiun</option>
+        <option>Kab.Madiun</option>
+        <option value="Ngawi" selected>Nganjuk</option>
+    </select>
+    <br /><br />
+    Komentar Anda :
+    
+    <textarea name="komentar" rows="5" cols="20"></textarea>
+    <br /><br />
+    <input type="submit" value="Mulai Proses!" >
+</form>
+</body>
+</html>

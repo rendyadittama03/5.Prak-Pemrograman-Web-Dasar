@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Klinik Sehat</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            font-family: Arial, sans-serif;
+            background: #eef2f9;
+            color: #26344a;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px #172d5018;
+        }
+
+        h1 {
+            text-align: center;
+            color: #315b91;
+            margin-top: 0;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #71839b;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 7px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #c5d1e0;
+            border-radius: 6px;
+            font: inherit;
+        }
+
+        .inline label {
+            display: inline-block;
+            margin: 8px 16px 5px 0;
+            font-weight: normal;
+        }
+
+        button {
+            margin-top: 22px;
+            padding: 11px 17px;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .submit {
+            background: #315b91;
+            color: white;
+        }
+
+        .reset {
+            background: #e3eaf4;
+            color: #26344a;
+            margin-left: 8px;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 20px;
+            color: #315b91;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Formulir Pendaftaran Pasien</h1>
+        <p class="subtitle">Klinik Sehat</p>
+
+        <form action="Formulir_Kliniksehat.html" method="get">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+            <label for="tanggal_lahir">Tanggal Lahir</label>
+            <input type="date" id="tanggal_lahir" name="tanggal_lahir" required>
+
+            <div class="inline">
+                <label>Jenis Kelamin</label><br>
+                <label><input type="radio" name="jenis_kelamin" value="Laki-laki" required> Laki-laki</label>
+                <label><input type="radio" name="jenis_kelamin" value="Perempuan"> Perempuan</label>
+            </div>
+
+            <label for="telepon">Nomor Telepon</label>
+            <input type="tel" id="telepon" name="telepon" placeholder="Masukkan nomor telepon" required>
+
+            <label for="poli">Poli Tujuan</label>
+            <select id="poli" name="poli" required>
+                <option value="">-- Pilih poli --</option>
+                <option value="Poli Anak">Poli Anak</option>
+                <option value="Poli Gigi">Poli Gigi</option>
+                <option value="Poli Umum">Poli Umum</option>
+                <option value="Poli KIA">Poli KIA</option>
+            </select>
+
+            <label for="tanggal_kunjungan">Tanggal Kunjungan</label>
+            <input type="date" id="tanggal_kunjungan" name="tanggal_kunjungan" required>
+
+            <label for="keluhan">Keluhan yang Dirasakan</label>
+            <textarea id="keluhan" name="keluhan" rows="5" placeholder="Jelaskan keluhan yang Anda rasakan"
+                required></textarea>
+
+            <div class="inline">
+                <label>Apakah sudah pernah berobat di klinik ini?</label><br>
+                <label><input type="radio" name="pasien_lama" value="Ya" required> Ya</label>
+                <label><input type="radio" name="pasien_lama" value="Belum"> Belum</label>
+            </div>
+
+            <label for="catatan">Catatan Tambahan</label>
+            <textarea id="catatan" name="catatan" rows="3" placeholder="Catatan tambahan (jika ada)"></textarea>
+
+            <button class="submit" type="submit">Kirim Pendaftaran</button>
+            <button class="reset" type="reset">Reset</button>
+        </form>
+
+        <a class="back" href="latihan.html">Kembali ke halaman utama</a>
+    </div>
+</body>
+
+</html>
