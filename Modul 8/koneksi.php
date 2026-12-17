@@ -1,3 +1,4 @@
 <?php
-    $host = mysqli_connect("localhost", "root", "", "unipma");
+    $host = mysqli_connect("localhost", "root");
+    $db=mysqli_select_db($host, "unipma")
 ?>
